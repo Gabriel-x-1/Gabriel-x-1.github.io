@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Gabriel Bilciurescu</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js"></script>
+</head>
+<body>
+<nav class="top"><div class="inner">
+  <a class="brand" href="index.html">Gabriel <span>Bilciurescu</span></a>
+  <ul>
+    <li><a href="index.html">about</a></li>
+    <li><a class="active" href="research.html">research</a></li>
+    <li><a href="projects.html">projects</a></li>
+    <li><a href="cv.html">cv</a></li>
+    <li><button id="theme" aria-label="Toggle dark mode"></button></li>
+  </ul>
+</div></nav>
+
+<main>
+  <h1 class="title"><b>Research</b></h1>
+  <p class="subtitle">Making agentic systems reliable enough to run real work.</p>
+
+  <p>My research is driven by problems I hit while deploying agents in production for government, healthcare and enterprise clients. Today that work centers on the infrastructure around the model: the harness, the tools, and the coordination between agents.</p>
+
+  <h2>Research themes</h2>
+  <div class="themes">
+    <div class="theme">
+      <h3>Agent harnesses and SDK design</h3>
+      <p>What the runtime around a model should provide: tool interfaces, context management, permissions, observability, and evaluation hooks. At Roam I design and build this layer.</p>
+    </div>
+    <div class="theme">
+      <h3>Multi-agent coordination</h3>
+      <p>How multiple agents divide work, share state, hand off tasks, and recover from partial failure, and when adding agents helps instead of adding noise.</p>
+    </div>
+    <div class="theme">
+      <h3>Evaluating agentic systems</h3>
+      <p>Measuring end-to-end task success on long-horizon, tool-using workflows, including support resolution, infrastructure operations and document review.</p>
+    </div>
+    <div class="theme">
+      <h3>Document intelligence and RAG at scale</h3>
+      <p>Classification, extraction and validation over large, messy document streams where accuracy has legal and financial consequences. The AFM pipeline reached 92% classification accuracy on 10,000+ documents a month.</p>
+    </div>
+    <div class="theme">
+      <h3>Speech and clinical NLP</h3>
+      <p>Robust transcription under real-world conditions, using multi-pipeline fallback across Azure Speech and Whisper, with privacy and compliance constraints built in from the start.</p>
+    </div>
+  </div>
+
+  <h2>Academic background</h2>
+  <div class="entry">
+    <div class="when">In progress</div>
+    <div><h3>M.Sc. in Artificial Intelligence</h3><p class="org">Faculty of Automatic Control and Computers, Politehnica University of Bucharest</p></div>
+  </div>
+  <div class="entry">
+    <div class="when">Completed</div>
+    <div><h3>B.Sc. in Computer Science</h3><p class="org">Politehnica University of Bucharest. Coursework included Neural Networks and AI, Algorithm Design, Data Structures.</p></div>
+  </div>
+
+  <h2>Writing and talks</h2>
+  <p>Technical write-ups on agent harness design and multi-agent coordination are in preparation. Until then, see the <a href="projects.html">projects</a> page for production systems, or <a href="mailto:gabi2015a1b1@gmail.com">get in touch</a>.</p>
+</main>
+
+<footer>&copy; 2026 Gabriel Bilciurescu</footer>
+</body>
+</html>
