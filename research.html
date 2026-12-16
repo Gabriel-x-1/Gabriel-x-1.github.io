@@ -23,63 +23,37 @@
   <h1 class="title"><b>Research</b></h1>
   <p class="subtitle">Making agentic systems reliable, measurable, and inspectable.</p>
 
-  <p>My research sits between systems and learning. On the systems side: the harnesses, tools and coordination protocols that turn a language model into an agent that can run for hours. On the learning side: what models can read, write and infer about structured artifacts, including the weights of other networks, and what training data and recipes make agentic behavior possible.</p>
+  <p>I work between systems and learning: the harnesses and coordination that let a model run as an agent, and what makes that behavior possible in training.</p>
 
   <h2>Featured study</h2>
   <div class="pub">
     <div class="venue">2026 &middot; Article and experiments &middot; in preparation</div>
     <h3>Weight-Space Programming: Language Models Write Neural Networks Without Training</h3>
-    <p>With a co-author. Code and data available on request.</p>
+    <p>Four frontier models wrote and read the raw weights of 23 networks, checked exactly and compared with gradient descent on identical architectures. Code and data on request.</p>
   </div>
-
-  <p>Recent work from MIT CSAIL introduced <i>weight-space programming</i>: a frontier language model reads or writes another network's weights directly, the way a programmer reads and writes code. Replications at scale cannot be checked exhaustively, so we built the smallest version of the experiment that can be verified completely.</p>
-
-  <p><b>Design.</b> Four Claude models (Haiku, Sonnet, Opus, Fable), 23 tasks, three samples each. Every network is verified exactly on every input. We compare against gradient descent on identical architectures (10 seeds per task), and add two controls aimed at the memorization critique: function-preserving weight scrambling, and networks found by gradient descent whose weights look nothing like a textbook solution. The full study ran on CPU for about $36 in model calls.</p>
-
   <div class="stats">
-    <div class="stat"><b>97%</b><span>correct on the first write (268 / 276)</span></div>
-    <div class="stat"><b>275 / 276</b><span>correct after test-case feedback</span></div>
-    <div class="stat"><b>94%</b><span>function identified from clean weights</span></div>
-    <div class="stat"><b>72 / 72</b><span>program-written networks up to 95,952 parameters</span></div>
+    <div class="stat"><b>97%</b><span>correct on the first write</span></div>
+    <div class="stat"><b>5 of 18</b><span>tasks gradient descent never solved</span></div>
+    <div class="stat"><b>94%</b><span>function read from raw weights</span></div>
+    <div class="stat"><b>72 / 72</b><span>program-written networks, up to 95,952 parameters</span></div>
   </div>
 
-  <table class="results">
-    <tr><th>Question</th><th>Finding</th></tr>
-    <tr><td>Can a model write correct weights from a plain-English spec, with no training and no code execution?</td><td>Yes at this scale: 268 of 276 networks right on the first write, 275 with test feedback.</td></tr>
-    <tr><td>How does that compare with gradient descent on the same architecture?</td><td>At tight sizes writing beat searching. Gradient descent never solved 5 of the 18 comparable tasks across 10 seeds. The models solved all five, four of them with only whole numbers and halves.</td></tr>
-    <tr><td>Can it read the function back from raw weights?</td><td>94% on clean networks, 92% on scrambled ones, 88% on weights found by gradient descent. The small drop under scrambling argues against pure memorization.</td></tr>
-    <tr><td>Where does it break as networks grow?</td><td>Failures were clerical, not conceptual: typing raw numbers fails from about 4k parameters, mostly through miscounted rows. Asking for a short program that builds the weights passed every run, up to 95,952 parameters.</td></tr>
-    <tr><td>Is data alone enough?</td><td>For a simple boundary, yes. From 200 labelled points and no formula, the best models matched gradient descent on a two-arm spiral (95.2% vs a 94.3% mean).</td></tr>
-  </table>
-
-  <p><b>Limitations.</b> Small networks only, four models from one vendor, and one task (the trained <i>product</i> network) was not read in the second experiment. We state these in the article.</p>
-
-  <h2>Research themes</h2>
+  <h2>Topics</h2>
   <div class="themes">
-    <div class="theme">
-      <h3>Agent harnesses and SDK design</h3>
-      <p>What the runtime around a model should provide: tool interfaces, context management, session budgeting, provider routing and fallback, observability, and evaluation hooks. This is my day-to-day work at Roam.</p>
-    </div>
-    <div class="theme">
-      <h3>Multi-agent coordination</h3>
-      <p>How lead and crew agents divide work, share state, hand off tasks and recover from partial failure, and when adding agents helps instead of adding noise.</p>
-    </div>
-    <div class="theme">
-      <h3>Evaluation of long-horizon agents</h3>
-      <p>Measuring end-to-end task success under a time, cost and capacity budget: controlled comparisons of model mix, effort level and capacity pools against wall-clock time, cost and publish success.</p>
-    </div>
-    <div class="theme">
-      <h3>Weight-space methods</h3>
-      <p>Models that read, write and edit networks directly, and the baselines and controls needed to say whether they reason about the network or lean on memorized priors.</p>
-    </div>
-    <div class="theme">
-      <h3>Training data and recipes for agentic capability</h3>
-      <p>How pre-training and mid-training data composition shapes tool use, planning and long-horizon behavior, and how to measure that effect cleanly. An active area of study for me, and the one I most want to collaborate on.</p>
-    </div>
-    <div class="theme">
-      <h3>Document intelligence and speech in regulated settings</h3>
-      <p>Production systems where accuracy has legal or clinical consequences: classification and validation over national-scale document streams, and clinical transcription with multi-pipeline fallback.</p>
-    </div>
+    <div class="theme"><h3>Agent harnesses and SDK design</h3></div>
+    <div class="theme"><h3>Multi-agent coordination</h3></div>
+    <div class="theme"><h3>Evaluation of long-horizon agents</h3></div>
+    <div class="theme"><h3>Pre-training and mid-training data and recipes</h3></div>
+    <div class="theme"><h3>Post-training and reinforcement learning for agents</h3></div>
+    <div class="theme"><h3>Verifiers and reward design</h3></div>
+    <div class="theme"><h3>Synthetic data and environments for agentic training</h3></div>
+    <div class="theme"><h3>Tool use and computer use</h3></div>
+    <div class="theme"><h3>Memory and context management for long-running agents</h3></div>
+    <div class="theme"><h3>Test-time compute and planning</h3></div>
+    <div class="theme"><h3>Weight-space methods and model editing</h3></div>
+    <div class="theme"><h3>Interpretability of agent behavior</h3></div>
+    <div class="theme"><h3>Efficient and on-device models</h3></div>
+    <div class="theme"><h3>Retrieval, document intelligence and speech in regulated settings</h3></div>
   </div>
 
   <h2>Academic background</h2>
