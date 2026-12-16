@@ -23,19 +23,53 @@
   <h1 class="title"><b>Projects</b></h1>
   <p class="subtitle">Production AI systems for public institutions and private clients in Europe and the US.</p>
 
-  <h2>Agent infrastructure</h2>
+  <h2>Agent infrastructure (Roam)</h2>
   <div class="cards">
     <div class="card">
-      <span class="metric">Roam</span>
-      <h3>Agent harnesses and SDK</h3>
-      <p>The infrastructure layer for agents: harness design, SDK, and research into multi-agent coordination. I lead this work.</p>
-      <div class="chips"><span>Agents</span><span>SDK</span><span>Multi-agent</span><span>Evaluation</span></div>
+      <span class="metric">Lead-and-crew agent sessions</span>
+      <h3>Agent harness and SDK</h3>
+      <p>Multi-phase pipeline (intake, implementation, automated fix) on the Claude Agent SDK, with queue-backed workers, per-job cancellation and a unified cost and trace record per run. I lead the design and operation of this layer.</p>
+      <div class="chips"><span>Claude Agent SDK</span><span>Redis Streams</span><span>FastAPI</span><span>AWS</span></div>
+    </div>
+    <div class="card">
+      <span class="metric">Multi-hour autonomous runs</span>
+      <h3>Self-improving build agents</h3>
+      <p>Long-running sessions that research, build and publish a product, then use the remaining time budget on improvement rounds. Headless-browser testing is exposed to the agent as a tool.</p>
+      <div class="chips"><span>Agents</span><span>Tool use</span><span>Browser automation</span></div>
+    </div>
+    <div class="card">
+      <span class="metric">Outage-tolerant</span>
+      <h3>Provider routing with fallback</h3>
+      <p>One place decides what a failure means and where a call goes next: same model on another route, then fallback models per role. An upstream key or provider outage degrades to an alternate route instead of taking features down.</p>
+      <div class="chips"><span>Routing</span><span>Reliability</span><span>Multi-vendor</span></div>
+    </div>
+    <div class="card">
+      <span class="metric">Agent-facing tooling</span>
+      <h3>MCP server</h3>
+      <p>The platform's mechanical tooling (scaffold, test, verify, publish) exposed over MCP so external agents such as Cursor and Claude Code can build and publish with the same tools as the in-house harness.</p>
+      <div class="chips"><span>MCP</span><span>Tool design</span><span>Python</span></div>
+    </div>
+    <div class="card">
+      <span class="metric">Controlled comparisons</span>
+      <h3>Agent configuration evaluations</h3>
+      <p>Experiments over model mix, effort level and capacity pools, measured on wall-clock time, cost and publish success, with every run traced.</p>
+      <div class="chips"><span>Evaluation</span><span>Cost analysis</span><span>Tracing</span></div>
     </div>
     <div class="card">
       <span class="metric">65% faster response time</span>
       <h3>Autonomous support agents (Broadcom, Netwrix)</h3>
       <p>Multi-agent architecture for ticket classification and resolution with intelligent priority routing and an automated suggestion engine. Agents resolve issues end to end, from the application down to infrastructure.</p>
       <div class="chips"><span>Multi-agent</span><span>RagFlow</span><span>Jira API</span><span>LLMs</span></div>
+    </div>
+  </div>
+
+  <h2>Research</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="metric">268 / 276 networks &middot; 94% read accuracy</span>
+      <h3>Weight-space programming study</h3>
+      <p>Language models write and read the raw weights of neural networks with no training, compared against gradient descent on identical architectures. <a href="research.html">Full results</a>.</p>
+      <div class="chips"><span>Python</span><span>NumPy</span><span>Experiment design</span><span>Claude models</span></div>
     </div>
   </div>
 
